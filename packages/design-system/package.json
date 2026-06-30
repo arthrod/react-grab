@@ -28,7 +28,7 @@
     "solid-js": "^1.9.10"
   },
   "devDependencies": {
-    "@babel/core": "^7.28.5",
+    "@babel/core": "^7.29.6",
     "@babel/preset-typescript": "^7.28.5",
     "babel-preset-solid": "^1.9.10",
     "esbuild-plugin-babel": "^0.2.3",
